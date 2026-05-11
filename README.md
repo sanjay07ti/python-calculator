@@ -1,2 +1,14 @@
-# python-calculator
-Simple calculator project using Python
+Python Calculator
+
+A simple calculator project built using Python
+
+Features
+ Addition
+ Subtraction
+ Multiplication
+ Division
+Technologies Used
+ Python
+ 
+Author
+Sanjay S A
